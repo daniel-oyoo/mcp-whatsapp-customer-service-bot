@@ -1,3 +1,5 @@
+![WhatsApp AI Customer Service Bot Architecture](architecture/flow-diagram.jpeg)
+
 # WhatsApp AI Customer Service Bot (Docs-First + MCP-Ready)
 
 A modular Node.js WhatsApp customer service bot built around a **Docs-First, AI-Second** architecture. Instead of letting an LLM guess prices, policies, or turnaround times, the bot checks structured business data (`prices.json`, `faqs.json`, `services.json`) first, uses an LLM only as a fallback, guides customers through a step-by-step order flow, enforces safety and pricing guardrails, and hands off cleanly to a human when needed.
