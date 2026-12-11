@@ -191,4 +191,3 @@ When moving from a single-instance prototype (`whatsapp-web.js` + JSON files) to
 * Add vector search (RAG) for larger document libraries, PII scrubbing, rate limiting, and structured observability/logging.
 * Expose `tools/` via a Model Context Protocol (MCP) server so external agents or orchestration clients can invoke pricing, order creation, and handoff tools directly.
 
-```
