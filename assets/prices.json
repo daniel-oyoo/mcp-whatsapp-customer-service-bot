@@ -1,0 +1,15 @@
+{
+  "currencyNote": "Urgent work adds +50% extra (Priority). Never invent prices.",
+  "unknownPriceReply": "Let me check with the team for exact price.",
+  "items": [
+    { "service": "Debug / Fix Code", "price": "$5 / Ksh 650", "delivery": "Same day" },
+    { "service": "Assignment", "price": "$15 / Ksh 1,950", "delivery": "1-3 days" },
+    { "service": "Small Project", "price": "$50 / Ksh 6,500", "delivery": "3-7 days" },
+    { "service": "Full System / Final Year Project", "price": "$150 / Ksh 19,500", "delivery": "1-4 weeks" },
+    { "service": "Project Proposal", "price": "$20 / Ksh 2,600", "delivery": "1-2 days" },
+    { "service": "PDFs / Notes / Past Papers", "price": "$3 / Ksh 400", "delivery": "Instant" },
+    { "service": "WhatsApp AI Bot - Basic", "price": "$50 / Ksh 6,500", "delivery": "1 day" },
+    { "service": "WhatsApp AI Bot - Pro", "price": "$100 / Ksh 13,000", "delivery": "1-2 days" },
+    { "service": "WhatsApp AI Bot - Premium + Hosting", "price": "$150 + $15/month", "delivery": "2 days" }
+  ]
+}

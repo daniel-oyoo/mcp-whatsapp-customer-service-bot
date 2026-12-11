@@ -1,0 +1,24 @@
+{
+  "business": {
+    "name": "Tech Core Hub",
+    "tagline": "We Build. We Debug. We Fix.",
+    "audience": "Students + small businesses",
+    "hours": "8am - 10pm EAT (bot is 24/7)",
+    "location": "Nairobi, Kenya — serves Kenya, Nigeria, and online worldwide",
+    "ownerContact": "OWNER_PHONE_OR_JID"
+  },
+  "menu": {
+    "greeting": "Hi! Welcome to Tech Core Hub ⚡\nWe Build. We Debug. We Fix.\n\nReply:\n1 - Prices\n2 - Order / Fix My Code\n3 - Project Proposal\n4 - WhatsApp Bot Service\n5 - Talk to Human",
+    "option2Prompt": "Send screenshot of your error / project + your deadline. I'll quote you in 10 mins.",
+    "option3Prompt": "Send your topic + course + university. I'll send a sample + quote.",
+    "option4Prompt": "WhatsApp AI Bot prices:\n• Basic: $50 / Ksh 6,500 (1 day)\n• Pro: $100 / Ksh 13,000 (1-2 days)\n• Premium + Hosting: $150 + $15/month (2 days)\n\nReply START to begin."
+  },
+  "orderSteps": [
+    { "key": "name", "prompt": "What is your name?" },
+    { "key": "service", "prompt": "What service do you need? (Debug / Assignment / Project / Proposal / PDF / Bot)" },
+    { "key": "details", "prompt": "Share the details (you can also send a screenshot or error info)." },
+    { "key": "deadline", "prompt": "What is your deadline?" },
+    { "key": "budget", "prompt": "Do you have a budget in mind? (Or reply 'none')" }
+  ],
+  "orderConfirmation": "Thanks {name}. I've saved your order. A human will send your exact quote in 10 mins. Pay 50% to start."
+}

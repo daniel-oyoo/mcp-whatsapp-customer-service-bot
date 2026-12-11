@@ -1,0 +1,52 @@
+[
+  {
+    "id": "how_to_order",
+    "keywords": ["order", "how do i order", "start order", "hire"],
+    "answer": "DM your problem + screenshot + deadline. You get a quote, pay a 50% deposit, and work starts."
+  },
+  {
+    "id": "how_to_pay",
+    "keywords": ["pay", "payment", "mpesa", "m-pesa", "usdt", "binance", "wise", "paypal", "deposit"],
+    "answer": "50% deposit before work, 50% after demo. Use M-Pesa for Kenya, or USDT (Binance TRC20) / Wise / PayPal for Nigeria and international."
+  },
+  {
+    "id": "delivery_time",
+    "keywords": ["how long", "delivery", "time", "fast", "turnaround", "days"],
+    "answer": "Debug is same day, assignments take 1-3 days, and projects depend on scope (we confirm before you pay). Urgent work is +50% extra."
+  },
+  {
+    "id": "do_or_explain",
+    "keywords": ["explain", "defend", "do the work", "teach", "tutor"],
+    "answer": "Both. We build/fix it AND explain it so you can understand and defend it."
+  },
+  {
+    "id": "proposal_rejected",
+    "keywords": ["proposal", "rejected", "chapter 1", "plagiarism", "university"],
+    "answer": "We write following your university format with a Chapter 1-3 structure and plagiarism-free focus."
+  },
+  {
+    "id": "safe_scam",
+    "keywords": ["safe", "scam", "trust", "legit", "fake"],
+    "answer": "You only pay a 50% deposit first, and we show proof or a demo before the remaining 50% balance."
+  },
+  {
+    "id": "fix_code_now",
+    "keywords": ["fix my code", "error", "bug", "debug now", "code file"],
+    "answer": "Send a screenshot of your error + code file and your deadline. We check free, then give you a quote."
+  },
+  {
+    "id": "languages",
+    "keywords": ["language", "languages", "python", "java", "javascript", "js", "html", "css", "php", "c++", "flutter", "sql"],
+    "answer": "We code in Python, Java, JavaScript, HTML/CSS, PHP, C++, Flutter, and SQL."
+  },
+  {
+    "id": "pdfs",
+    "keywords": ["pdf", "pdfs", "notes", "past papers", "tutorials", "stock"],
+    "answer": "Yes, we have Notes, Past Papers, and Tutorials starting at $3 / Ksh 400 (Instant). Send your course name to check stock."
+  },
+  {
+    "id": "bot_like_this",
+    "keywords": ["bot like this", "whatsapp bot", "business bot", "ai bot"],
+    "answer": "Yes, we build WhatsApp AI bots starting from $50 / Ksh 6,500. Reply 4 or START to see options."
+  }
+]

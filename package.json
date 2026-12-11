@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-cs-bot",
+  "version": "1.0.0",
+  "description": "Tech Core Hub WhatsApp AI Customer Service Bot",
+  "main": "api/bot.js",
+  "scripts": {
+    "start": "node api/bot.js",
+    "test": "node --test mcp/tests/**/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.3",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
