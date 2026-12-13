@@ -34,7 +34,7 @@ async function handleIncomingMessage({ userId, text = "", hasMedia = false, waCl
     if (lower === "/bot" || lower === "resume bot") {
       session.humanMode = false;
       session.confusionCount = 0;
-      return { reply: "Bot is back online. Reply *Menu* to see options.", handoff: false };
+      return { reply: "Bot is back online. Reply Menu to see options.", handoff: false };
     }
     return { reply: null, handoff: true };
   }
@@ -74,6 +74,28 @@ async function handleIncomingMessage({ userId, text = "", hasMedia = false, waCl
     };
     session.orderFlow = null;
 
+    //validate order here
+    let orderAttempts = 3;
+
+    while(orderAttempts<=3){
+
+      //valid json
+      //types and all match -- good let it pass as a valid order
+        if(validateOrder(completed)){
+          cleanOrder(completed);
+          break;
+        }else{
+          //let ai redo it again
+          //this mayb frustrate users so lets only recollect valida parts
+          //or validate one by one 
+          retakeOrder(completed,ErrorsPlusReasons);
+        }
+        //try resoltuion either exit ,human calling or just end session with notice
+        if(orderAttempts==3)resolveOrderTaking(completed,ErrorsPlusReasons);
+        orderAttempts++;
+    }
+
+    
     const saved = saveOrder(completed);
     const ownerId = process.env.OWNER_WHATSAPP_ID || servicesData.business.ownerContact;
     if (waClient && ownerId && ownerId !== "OWNER_PHONE_OR_JID") {
