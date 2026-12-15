@@ -1,6 +1,7 @@
 ﻿# Dependencies & environment
 node_modules/
 .env
+orders.json
 .env.*
 !.env.example
 *.txt
